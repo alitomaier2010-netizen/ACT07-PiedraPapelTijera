@@ -1,3 +1,7 @@
+> **Repositorio independiente** — separado de `Actividades-2.0` el 26/11/2026.
+> GitHub: https://github.com/alitomaier2010-netizen/ACT07-PiedraPapelTijera
+> GitLab: https://gitlab.com/Alitopro/ACT07-PiedraPapelTijera
+
 # Piedra, Papel o Tijera — Persistencia de datos con struct + fstream
 
 **Actividad 7 — Mini juego «Piedra, Papel o Tijera» con persistencia de datos** · Laboratorio de Programación · 5.º 3.ª A-B · E.E.S.T. N.º 1 «Eduardo Ader»
